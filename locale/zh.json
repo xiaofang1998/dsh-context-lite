@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "上下文精简",
+    "description": "新会话只携带你保留的工具组和技能。关掉用不到的部分，每一轮都省下上下文。",
+    "detail": "docs/DETAIL.md"
+  }
+}
