@@ -16,6 +16,8 @@ DSH 插件。新会话和当前打开的会话只加载你保留的工具组和�
 
 仓库地址：<https://github.com/xiaofang1998/dsh-context-lite>
 
+已收录到 [DSH Plugin Market](https://dsh-plugin.market/plugin/xiaofang1998/dsh-context-lite)（独立社区插件市场）。仓库已加 `dsh-plugin` topic。
+
 依赖 DSH 0.3.0-rc.2 的工具层、技能层和 Agent 作用域 API。升级 DSH 后请先跑一遍 `node --test test/rules.test.js`，再在会话里确认 `tools:sdk` 和技能目录。
 
 ## 它怎么工作
